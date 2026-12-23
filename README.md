@@ -103,3 +103,7 @@ Features use only orders before 2026-08-01, and a check in the notebook confirms
 
 - **Dashboard:** a one-page Databricks dashboard on the gold tables, defined in [`dashboard/`](dashboard/).
 - **Scheduled extraction:** [`daily_extract.yml`](.github/workflows/daily_extract.yml) runs [`daily_extract.py`](scripts/daily_extract.py) every day in GitHub Actions. It needs `PG_URL` and `MONGO_URL` under the repository's Actions secrets; without them it extracts the weather only and says so in the log.
+
+## License
+
+The code is under the [MIT License](LICENSE).

@@ -9,9 +9,9 @@ jobs:
   extract:
     runs-on: ubuntu-latest
     steps:
-      - uses: actions/checkout@v4
+      - uses: actions/checkout@v7
 
-      - uses: actions/setup-python@v5
+      - uses: actions/setup-python@v7
         with:
           python-version: "3.11"
 
@@ -25,7 +25,7 @@ jobs:
         run: python scripts/daily_extract.py
 
       # keeps the raw files for 7 days as a download on the run page
-      - uses: actions/upload-artifact@v4
+      - uses: actions/upload-artifact@v7
         with:
           name: raw-files
           path: raw/
